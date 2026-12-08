@@ -1,0 +1,9 @@
+{
+  "name": "turki-omar-album",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ألبوم الملف التعريفي لمجموعة تركي عمر",
+  "scripts": {
+    "dev": "npx --yes serve . -l 3001"
+  }
+}
